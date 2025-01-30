@@ -39,3 +39,6 @@ General:
     TestResultsFile: tests/test_results/EventRatesV2TDR.txt
 ```
 
+## Usage notes
+CVMFS may randomly break causing some file I/O issues
+
